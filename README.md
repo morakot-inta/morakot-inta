@@ -32,18 +32,15 @@ I design secure, scalable cloud platforms, specializing in high-availability arc
 
 ---
 
-### 📊 GitHub Activity
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=morakot-inta&show_icons=true&theme=transparent&hide_border=true)
+### 🚀 Featured Work
+
+| Project | What it shows |
+| :--- | :--- |
+| [**Azure Login with OpenID Connect**](https://github.com/morakot-inta/Use-the-Azure-Login-action-with-OpenID-Connect) | Hands-on labs for signing in to Azure from GitHub Actions without storing secrets, from first login to AKS deployment |
+| [**OIDC Lab App**](https://github.com/morakot-inta/oidc-lab-app) | Companion sample app: build to ACR and deploy to AKS with its own least-privilege identity |
 
 ---
 
 ### 🌐 Connect with Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/morakot-inta-5b4102152) 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:morakot.inta@gmail.com)
-
-<p align="right">
-  <a href="https://visitcount.itsvg.in">
-    <img src="https://visitcount.itsvg.in/api?id=morakot-inta&icon=0&color=0" alt="visitor count"/>
-  </a>
-</p>
-
