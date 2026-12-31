@@ -1,8 +1,8 @@
 # <img src="https://github.com/JayantGoel001/JayantGoel001/raw/master/GIF/Earth.gif" width="30"> Hello, I'm Morakot Inta
 
-**Cloud Solutions Architect | Pre-sales Engineer | Kubernetes Specialist**
+**Cloud & AI Solutions Architect | Pre-sales Engineer | Kubernetes Specialist**
 
-I design and implement scalable cloud ecosystems, specializing in high-availability architecture, automated CI/CD pipelines, and robust security frameworks. Currently focused on building performant solutions with **Go** and **TypeScript**.
+I design secure, scalable cloud platforms, specializing in high-availability architecture, Kubernetes, and infrastructure automation. Currently focused on **AI-ready cloud platforms** and **agentic workflows** that take ideas from design to delivery faster.
 
 ---
 
@@ -10,9 +10,9 @@ I design and implement scalable cloud ecosystems, specializing in high-availabil
 
 | Category | Technologies |
 | :--- | :--- |
+| **AI & Agents** | ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat&logo=claude&logoColor=white) ![Microsoft Foundry](https://img.shields.io/badge/Microsoft%20Foundry-0078D4?style=flat) ![MCP](https://img.shields.io/badge/MCP-000000?style=flat&logo=modelcontextprotocol&logoColor=white) |
 | **Cloud** | ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=flat&logo=microsoftazure&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=Cloudflare&logoColor=white) |
 | **Infrastructure** | ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=flat&logo=kubernetes&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=flat&logo=terraform&logoColor=white) |
-| **Development** | ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=flat&logo=go&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white) ![Hono](https://img.shields.io/badge/Hono-E36002?style=flat&logo=hono&logoColor=white) |
 | **Automation** | ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=flat&logo=githubactions&logoColor=white) |
 
 ---
@@ -24,8 +24,7 @@ I design and implement scalable cloud ecosystems, specializing in high-availabil
   <img src="https://images.credly.com/size/680x680/images/c3ab66f8-5d59-4afa-a6c2-0ba30a1989ca/CERT-Expert-DevOps-Engineer-600x600.png" title="Azure DevOps Engineer Expert" width="100"/>
   <img src="https://images.credly.com/images/35d18649-95c6-4c78-b07a-cfc1362318f3/azure-administrator-associate.png" title="Azure Administrator Associate" width="100"/>
   <img src="https://images.credly.com/images/8b8ed108-e77d-4396-ac59-2504583b9d54/cka_from_cncfsite__281_29.png" title="Certified Kubernetes Administrator" width="100"/>
-  <img src="https://raw.githubusercontent.com/cncf/artwork/main/other/kss/color/kubernetes-security-specialist-color.png" titl
-e="Certified Kubernetes Security Specialist" width="100"/>
+  <img src="https://raw.githubusercontent.com/cncf/artwork/main/other/kss/color/kubernetes-security-specialist-color.png" title="Certified Kubernetes Security Specialist" width="100"/>
   <img src="https://images.credly.com/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" title="AWS Solution Architect Associate" width="100"/>
   <img src="https://images.credly.com/images/89efc3e7-842b-4790-b09b-9ea5efc71ec3/image.png" title="GitHub Actions" width="100"/>
   
@@ -35,7 +34,6 @@ e="Certified Kubernetes Security Specialist" width="100"/>
 
 ### 📊 GitHub Activity
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=morakot-inta&show_icons=true&theme=transparent&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=morakot-inta&layout=compact&theme=transparent&hide_border=true)
 
 ---
 
@@ -48,3 +46,4 @@ e="Certified Kubernetes Security Specialist" width="100"/>
     <img src="https://visitcount.itsvg.in/api?id=morakot-inta&icon=0&color=0" alt="visitor count"/>
   </a>
 </p>
+
