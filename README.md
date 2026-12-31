@@ -36,6 +36,7 @@ I design secure, scalable cloud platforms, specializing in high-availability arc
 
 | Project | What it shows |
 | :--- | :--- |
+| [**Azure AIOps Agent**](https://github.com/morakot-inta/azure-aiops-agent) | Proof of concept: an AI agent on Microsoft Foundry that answers questions from Azure Monitor logs through a guarded MCP server |
 | [**Azure Login with OpenID Connect**](https://github.com/morakot-inta/Use-the-Azure-Login-action-with-OpenID-Connect) | Hands-on labs for signing in to Azure from GitHub Actions without storing secrets, from first login to AKS deployment |
 | [**OIDC Lab App**](https://github.com/morakot-inta/oidc-lab-app) | Companion sample app: build to ACR and deploy to AKS with its own least-privilege identity |
 
