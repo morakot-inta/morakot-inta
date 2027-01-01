@@ -36,6 +36,7 @@ I design secure, scalable cloud platforms, specializing in high-availability arc
 
 | Project | What it shows |
 | :--- | :--- |
+| [**AI Gateway**](https://github.com/morakot-inta/ai-gateway-showcase) | One API for many AI models, with virtual keys, team budgets, personal data masking and cost tracking. Built in Go on Azure (design and screenshots; source private) |
 | [**Azure AIOps Agent**](https://github.com/morakot-inta/azure-aiops-agent) | Proof of concept: an AI agent on Microsoft Foundry that answers questions from Azure Monitor logs through a guarded MCP server |
 
 ---
